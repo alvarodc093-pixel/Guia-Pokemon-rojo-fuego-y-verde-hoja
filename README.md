@@ -8,7 +8,7 @@
 
 ![Portada de Escarlata y Púrpura](docs/img/portada-sv.png)
 
-## En resumen
+## Resumen
 
 - **Qué es:** una web sin frameworks ni build. Cada juego tiene su página con la misma estructura y sus propios colores. Se pasa de uno a otro desde el desplegable «Pokédex» del menú.
 - **Juegos:** Rojo Fuego y Verde Hoja (`index.html`) y Escarlata y Púrpura con sus dos DLC (`escarlata-purpura.html`).
